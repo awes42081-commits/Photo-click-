@@ -1,0 +1,4 @@
+# Sufyan Photoshoot - Cloudflare settings
+name = "sufyan-photoshoot"
+main = "worker.js"
+compatibility_date = "2025-09-01"
